@@ -2,7 +2,7 @@
 name = "readwise-kindle-web"
 version = "0.1.0"
 description = "Mobile-friendly Kindle web reader for Readwise Reader's Later library"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.100.0,<1.0",
     "uvicorn[standard]>=0.23.0,<1.0",
